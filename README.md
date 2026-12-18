@@ -24,7 +24,7 @@ A six-servo biped walking robot reproduced as a Unity digital twin. The robot is
 
 ## Repository Status
 
-The Unity project and firmware are being added progressively.
+Documentation, images and demonstration media for this project are being added progressively.
 
 ## Author
 
